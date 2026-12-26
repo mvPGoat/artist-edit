@@ -250,11 +250,13 @@ export default function Home() {
 
       <Section title="画质修复 / 补帧教学">
         <Card>
-          <p className="text-2xl font-bold mb-2">Topaz video ai / SVFI</p>
+          <p className="text-2xl font-bold mb-2">Topaz video ai</p>
           <div className="text-white/60 space-y-1 text-sm">
-            <p>远程 ToDesk 教学手把手安装 + 调参数：60元</p>
-            <p>单参数：40元</p>
-            <p>补帧教学：30元(需先自行至steam购买SVFI)</p>
+            <p>远程ToDesk教学手把手安装+调参数：60元</p>
+            <p>单参数截图：40元</p>
+               <p className="text-2xl font-bold mb-2">SVFI</p>
+            <p>远程补帧教学：40元(需先自行至steam购买SVFI)</p>
+            <p>单参数截图：20元</p>
           </div>
         </Card>
       </Section>
