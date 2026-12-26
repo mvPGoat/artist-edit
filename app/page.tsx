@@ -174,14 +174,13 @@ export default function Home() {
       <Section title="抖音共创服务">
         <Card>
           <p className="text-2xl font-bold mb-2">30元 / 人</p>
-          <p className="text-white/70 mb-4">每月4次 · 每次2人</p>
+          <p className="text-white/70 mb-4">每月4次共创 · 每次带2个人</p>
 
           <div className="text-white/60 space-y-1 text-sm">
-           <p>不支持指定球星和发布日期</p>
-            <p>付款进入排队</p>
-            <p>付完款发抖音号</p>
+           <p>无确定发布日期</p>
+            <p>付款进入排队 付完款发抖音号即可</p>
             <p>排队期间排不到随时可退款</p>
-            <p>插队每插一人/2元</p>
+            <p>插队每插一人+3元</p>
           </div>
         </Card>
       </Section>
